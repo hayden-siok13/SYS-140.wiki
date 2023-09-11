@@ -1,0 +1,11 @@
+Introduction: In this lab we explored data using a program commonly called a hex editor. A hex editor allows you to directly examine the contents of a file without regard to its file 'type'. This means that data will be displayed without using their associated application. Data will be displayed in their raw form using hexadecimal, binary, and other encoding systems.
+
+Objective: The objective of this lab is to gain experience with data represented using different systems and different data types. As well as gaining familiarity with binary and hexadecimal.
+
+Part 1 - Files represented in different formats:
+We started by creating a google doc with some text on it and saved it as a .txt file and .pdf file. Following which we opened that saved files in hexed.it hex editor.
+After opening both of the files in the hex editor we looked at the data that made up the two files. Drawing conclusions as to why the data that each file uses is different but the text itself is still the same. The conclusions drawn from are that the data the two files show is different because they are different kinds of files. So when they were saved as the different file types the text that the files contained was turned into different kinds of data that fit the file type.
+The search bar allows one to look through different data types while finding the same value because depending on the different files the data type will change even for the same value. This is why the search function allows for searching through different data types for the same value. 
+Part 2 - Data and Files:
+Next we saved a .jpg to our computers of the Champlain college logo then opened that in the hex editor as well. When looking at the .jpg file in the editor we see hexadecimal numbers. We will see the data that makes up the file and not the picture itself. If we wanted to see the actual image the file would need to be interpreted by a program that can display .jpg files such as a browser, without that the file will just show hexadecimal numbers. When looking at the .jpg file in hex editor we se not only the data that makes up the image but we also see the details about the file stored by the operating system. When looking at the data in the file we can see that it was made using Adobe Photoshop, as well as finding the hidden message left in the text. 
+Part 3 - Signed and Unsigned Numbers: 
