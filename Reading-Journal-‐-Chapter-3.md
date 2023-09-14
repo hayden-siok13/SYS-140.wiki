@@ -19,4 +19,5 @@ L1 Cache: Cache memory integrated into the processor.
 L2 Cache: Cache in the processor packaging, but not part of the CPU; also called on-die cache.
 L3 Cache: Usually found in the more powerful processors and can be located in the CPU housing (on-die) or on the motherboard. 
 Usually, the more cache memory a system has, the better that system performs, but this is not always true. System performance also depends on the efficiency of the cache controller (the chip that manages the cache memory), the system design, the amount of available hard drive space, and the speed of the processor.
-
+Clocking: 
+The motherboard generates a clock signal that is used to control the transfer of 1s and 0s to and from the processor. Clock signals can be illustrated as a sign wave. One clock cycle is from one point on the sine wave to the next point that is located on the same point on the sine wave later in time. 
