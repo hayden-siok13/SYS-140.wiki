@@ -24,3 +24,28 @@ Usually, the more cache memory a system has, the better that system performs, bu
 
 Clocking: 
 The motherboard generates a clock signal that is used to control the transfer of 1s and 0s to and from the processor. Clock signals can be illustrated as a sign wave. One clock cycle is from one point on the sine wave to the next point that is located on the same point on the sine wave later in time. Threading techniques are used to speed up processor efficiency. A thread is a small piece of an application process that can be handled by an operating system. Each thread can share resources, such as the processor or cache memory, with other threads. 
+
+Graphics Processing Unit(GPU): 
+Intel and AMD have integrated graphics which means there is a low spec graphics card. The integrated GPUs are also known as IGPU or IGP. Separate graphics cards can be purchased and installed separately which helps relieve stress on the CPU and allows for betters graphics. A computer system can also have multiple GPUs. 
+
+Processor Cooling:
+Keeping the CPU cool is crucial. Both Intel and AMD have technologies that reduce processor energy consumption and reduce heat. They do this by turning off unused parts of the processor or slowing down the processor when it starts overheating. These measures on their own are not enough. Systems now use many methods for cooling down a CPU such as a heat sink or a fan.
+Methods of cooling a cpu/computer system:
+Heat Sink: A block of metal(usually aluminum or copper), metal bars, or metal fins that attach to the top of the processor is transferred to the heat sink and then blown away by the air flow throughout the computer case. 
+Fan: Fans can be attached to the processor, beside the processor, and in the case.
+Thermal Paste/Thermal Pad: Thermal paste, compound, or grease is applied to the top of the processor before a heat sink is attached. Some heat sinks and fans come pre-applied. A thermal pad provides uniform heat dispersion and lies between the processor and the heat sink.
+Liquid Cooling: Liquid is circulated through the system, including through a heat sink that is mounted on the CPU. Heat from the processor is transferred to the cooler liquid. The now-hot liquid is transported to the back of the system, converted to heat, and released outside the case. CPU temperature remains constant, no matter the usage. Some systems require the liquid to be periodically refilled. 
+Phase-Change Cooling: Expensive option that uses a technique similar to a refrigerator: A gas is converted to a liquid that is converted back to gas. 
+Heat Pipe: A metal tube used to transfer heat away from an electronic component.
+Passive Cooling: Passive cooling involves no fans, so a heat sink that does not have a fan is attached is known as a passive heat sink.
+
+Chipsets: 
+The principal chips on the motherboard that work in conjunction with the processor are known collectively as a chipset. Chipsets control the maximum amount of motherboard memory, the type of RAM chips, the motherboard’s capacity for two or more CPUs, and whether the motherboard supports the latest version of PCIe. The chipset is a square integrated circuit and looks similar to a processor. You normally can’t see this because the chipset is soldered to the motherboard and commonly covered with a heat sink. Usually, a chipset goes with a particular processor and determines which memory chips a motherboard can have.
+
+
+Response:
+This chapter was filled with some useful and new information having to do with the components that make up a computer. A lot of the information covered in this chapter I already knew as I have built my own gaming pc prior to coming to college. But there were still some new things that I learned such as what chipsets do and how they relate to the power of a computer and what memory a motherboard can support. 
+
+
+
+
