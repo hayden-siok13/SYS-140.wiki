@@ -12,19 +12,34 @@ Hard drive systems must have a set of rules to operate. These rules specify the 
 
 Hard Drive Preparation Overview:
 -Cluster: The smallest amount of space reserved for one file and is made up of a specific number of sectors. The operating system sets aside one cluster as a minimum for every file. 
--Sector: 
--Cylinder:
+-Sector: what makes up clusters, is a mall part of the hard drive. The amount of sectors per track varies. 
+-Cylinder: A part of the hard drive, it is the rings that make up the different storages of the hard drive. Cylinders can be the primary partition cylinders or the extended partition cylinders. 
 
 Fault Tolerance:
-
+A drive array is the use of two or more hard drives configured for speed, redundancy, or both. Redundant array of independent disks (RAID) allows reading from and writing to multiple hard drives for larger storage areas, better performance, and fault tolerance. Fault tolerance is the ability to continue functioning after hardware or software failure. RAID arrays can be implemented with hardware or software. Hardware RAID is configured through the BIOS, while software RAID is configured through Windows or through software provided by the RAID adapter manufacturer. RAID comes in many different levels, but the ones implemented in the Windows environment are 0, 1, and 5. "nested' RAID means that RAID levels are combined. 
+Raid Level's:
+RAID 0:Also called disk striping or disk striping without parity. Data is alternately written on two or more hard drives, which increases system performance. These drives are seen by the system as one logical drive. RAID 0 does not protect data when a hard drive fails. This had the fastest read and write performance.
+RAID 1: Also called disk mirroring or disk duplexing. RAID 1 protects against hard drive failure. Disk mirroring uses two or more hard drives and one disk controller. The same data is written to two drives. If one drive should fail, the system continues to function. With disk duplexing a similar concept is used except that two disk controllers are used. Performance is slightly degraded when writing data because it has to be written to two drives.
+RAID 1+0: A mirror set and a striped set combined with four hard drives as a minimum. The difference between 1+0 and 0+1 is that 1+0 has a striped set from a set of mirrored drives. Also called RAID 10. This mode can read from drive quickly, but has a slight degradation when writing.
+RAID 5: Also called disk striping with parity. RAID 5 writes data to three or more hard drives. Included with the data is parity information. If a drive fails, the data can be rebuilt from the other two drives' information. This level can read and write data quickly. 
+In short with RAID 0 block of data are placed on alternating drives. With RAID 1, the same block of data is written to two drives. RAID 5 has one drive that contains parity information for particular blocks of data such as B1 and B2. RAID drives are often hot swappable- they can be removed or installed while power is applied to the computer. 
 
 
 Useful Terms:
+Basic Storage: One of the two types of storage. This is what has traditionally been known as a partition. It is the default method because it is used by all operating systems. 
+Basic Disk: Any drive that has been partitioned and set up for writing files. A basic disk has primary partitions, extended partitions, and logical drives contained within the extended partitions.
+Dynamic Storage: The second type of storage; contrast with basic storage. Allows you to create primary partitions, logical drives, and dynamic volumes on storage devices. More powerful than basic storage in that it allows creation of simple, spanned, or striped volumes using dynamic disks.
+Dynamic Disk: A disk made up of volumes. A volume can be the entire hard disk, parts of the hard disk combined into one unit, and other specific types of volumes, such as single spanned, or striped volumes, Cannot be on a removable drive.
+File system: defines how data is stored on a drive.
+High-level formatting: prepares the drive for use for a particular file system.
 Partitioning: partitioning a hard drive allows a drive letter to be assigned to one or more parts of the hard drive.
 Primary Partition: when there is only one hard drive installed in a system and the entire hard drive is one partition.
-High-level formatting: prepares the drive for use for a particular file system.
-File system: defines how data is stored on a drive.
+Simple Volume: Disk space allocated from one hard drive. The space does not have to be contiguous.
+Spanned Volume: Disk space created from multiple hard drives. Also known as "just a bunch of disks" (JBOD). Windows writes data to a spanned volume in such a way that the first hard drive is used until the space is filled. Then, the second hard drive's space is used for writing. This continues until all hard drives in the spanned volume are utilized.
+Striped Volume: Holds the files needed to boot the operating system.
+Boot Volume: Holds the remaining operating system files. Can be the same volume as the system volume.
+RAW Volume: A volume that has never been high-level formatted and does not contain a file system.
 
 
-
+This chapter of the book I felt was useful as it gave good break downs on the workings of different forms of storage. Which will be an important thing to know of and how to work with when working with computers. The stuff in this chapter is especially good for anyone wanting to work in an IT type job where they would be fixing and working with the different storages.
 
