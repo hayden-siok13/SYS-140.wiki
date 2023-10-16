@@ -12,7 +12,9 @@ Lab Journal Questions:
 3. Find and compare 2 hard drives of the same capacity from newegg that have a significant price difference. What may be the reason for this, include one specification to back up your thoughts?
 -There are many things that could contribute to different pricing between same capacity hard drives. One such thing that could cause a price difference is the speed at which the hard drive can read and write data. One such example of this is two 4TB hard drives that almost exactly the same but one has 5400 RPM while the other has 7200 RPM with the second one being more expensive. 
 4. Compare an SSD to a hard drive.
--
+-SSDs and hard drives have different read and write speeds with SSDs normally having a much greater read/write speed compared to a hard drive. Another feature that is a big difference between SSDs and hard drives are the actual size of the memory unit. SSDs are much smaller and more compact than hard drives. SSDs are normally installed right onto the motherboard while hard drives are separate from the motherboard and connected through wires. 
+5. Briefly describe the difference between SAN and NAS:
+NAS is a single storage device that serves files over the ethernet and is relatively inexpensive. NAS devices are easier for a home user or small business to set up. While SAN is a tightly coupled network of multiple devices that is more expensive and complex to set up and manage. A SAN is better suited for larger businesses and requires administration by IT staff. NAS is a device or devices with a large data storage capacity that provide file-based data storage services to other devices on a network. The key characteristics of NAS are file-level access, simplicity, and scalability. SAN are engineered for high-performance and mission-critical applications. They function by connecting multiple storage devices, such as disk arrays or tape libraries, to a dedicated network that is separate from the main local area network. Key characteristics of SANs are block-level access, performance, and scalability. 
 
 
 
