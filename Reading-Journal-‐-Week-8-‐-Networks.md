@@ -1,0 +1,2 @@
+Networking Overview:
+There are all different kinds of networks around us such as, a network of roads and interstate highways, a telephone network, electrical networks that provide electricity to our houses, air traffic control networks, cellular networks that allows cell/phones/smartphones to connect to one another as well as the internet, and peoples networks of their friends and family. 
