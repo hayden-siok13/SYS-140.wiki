@@ -1,0 +1,2 @@
+Objective: 
+The objective of our lab this time is to gain familiarity  with some of the fundamental tools used when working with networks in Windows. These tools are commands that are run from the windows command line.
