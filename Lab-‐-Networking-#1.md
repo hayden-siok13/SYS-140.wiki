@@ -1,2 +1,11 @@
 Objective: 
 The objective of our lab this time is to gain familiarity  with some of the fundamental tools used when working with networks in Windows. These tools are commands that are run from the windows command line.
+
+Completing the lab:
+This lab will be primarily done in our Windows Vm with some of the ending parts also happening in our Ubuntu VM. We will be doing work with IP addresses so as a quick review. An IP address is a unique address that identifies a device on the internet or a local network. IP stands for "Internet Protocol," which is the set of rules governing the format of data sent via the internet or local network. There are two versions of IP: internet protocol version 4 (IPv4) and internet protocol version 6 (IPv6). One reason IPv6 is replacing IPv4 is that it provides a larger number of IP addresses than IPv4. When multiple devices on the same network are connected to the internet, it's important that there's a unique address available for each device. IPv4 is able to provide over 4 billion unique IP addresses. While IPv6 is able to provide 340 trillion addresses. The first thing we started off with doing in this lab was to use the ping command. We pinged champlain.edu and 8.8.8.8. After getting those ping results we moved onto using the nslookup command. We used the nslookup command for 8.8.8.8 and for chamlplain.edu recording their results. After working with nslookup we moved on to working with tracert. We used tracert to trace the route network traffic takes to UVM and Kyiv. The next command we familiarized ourselves with was the getmac command. We used this command to look at the mac address of our own device. 
+
+Commands Used:
+ping: This command is used to test a connection between one device and another. It sends packets to the designated IP address after ping command.
+nslookup: This command is used to identify the domain names from IP addresses and IP addresses from domain names. 
+tracert: this command shows you the path your network traffic is taking from your device to the desired IP or URL. This is shown in hops. 
+getmac: The getmac command is used to show the MAC address of of network interfaces. 
